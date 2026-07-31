@@ -8,7 +8,7 @@ How to build:
 
 ```
 git checkout release
-make -j
+make
 ./st
 ```
 
@@ -42,8 +42,16 @@ taken from `config.def.h`.
 
 ### scrollback
 
-scrollback buffer, works
+scrollback buffer, works => keep
+
+"upgraded" to st-scrollback-reflow-standalone-extended
 
 ### anysize
 
-produces variable border on the top => ugly, remove
+fixes empty space / artifacts on the edge on framework 13's strange display resolution, 2256x1504 => keep
+
+(previously produced variable border on the top and was thus removed)
+
+### drag-n-drop
+
+not used yet, does not hurt either => keep
